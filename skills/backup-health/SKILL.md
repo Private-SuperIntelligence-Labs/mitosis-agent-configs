@@ -1,6 +1,6 @@
 ---
 name: backup-health
-description: Check current backup health: last snapshot, schedule status, and storage usage. Use when auditing whether backups are current.
+description: "Check current backup health: last snapshot, schedule status, and storage usage. Use when auditing whether backups are current."
 version: 1.0.0
 tags: ["backup", "audit", "health"]
 license: Proprietary
