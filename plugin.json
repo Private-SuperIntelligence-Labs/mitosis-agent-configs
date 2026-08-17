@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mitosis-backups",
+  "version": "1.0.0",
+  "description": "Encrypted S3 backups for AI agent workspaces: create, list, restore, diff, health-check, schedule, and subscribe — as agent skills plus the Mitosis MCP servers.",
+  "author": {
+    "name": "Mitosis Labs",
+    "email": "pj@mitosislabs.ai",
+    "url": "https://mitosislabs.ai"
+  },
+  "homepage": "https://mitosislabs.ai/backups",
+  "repository": "https://github.com/OperatingSystem-1/mitosis-agent-configs",
+  "license": "MIT",
+  "keywords": [
+    "backup",
+    "snapshot",
+    "restore",
+    "workspace",
+    "s3",
+    "encrypted",
+    "skills",
+    "mcp"
+  ]
+}
