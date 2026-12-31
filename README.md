@@ -32,13 +32,13 @@ Or use the REST API directly: [`https://mitosislabs.ai/api/v1`](https://mitosisl
 
 ## Agent skills
 
-[![skills.sh](https://skills.sh/b/operatingsystem-1/mitosis-agent-configs)](https://www.skills.sh/operatingsystem-1/mitosis-agent-configs)
+[![skills.sh](https://skills.sh/b/Private-SuperIntelligence-Labs/mitosis-agent-configs)](https://www.skills.sh/Private-SuperIntelligence-Labs/mitosis-agent-configs)
 
 The official Mitosis backup skills live in [`skills/`](skills/) and are
-published on [skills.sh](https://www.skills.sh/operatingsystem-1/mitosis-agent-configs):
+published on [skills.sh](https://www.skills.sh/Private-SuperIntelligence-Labs/mitosis-agent-configs):
 
 ```bash
-npx skills add OperatingSystem-1/mitosis-agent-configs
+npx skills add Private-SuperIntelligence-Labs/mitosis-agent-configs
 ```
 
 Skill manifests are also served (with content digests) from
